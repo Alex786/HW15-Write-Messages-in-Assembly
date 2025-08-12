@@ -1,0 +1,27 @@
+; Alexander Brown
+; CSCI 320
+; HW 15 - Write Messages in Assembly
+
+LDBA 0x003D,d ;J
+STBA 0xFC16,d
+LDBA 0x003E,d ;a
+STBA 0xFC16,d
+LDBA 0x003F,d ;c
+STBA 0xFC16,d
+LDBA 0x0040,d ;k
+STBA 0xFC16,d
+LDBA 0x0041,d ;space
+STBA 0xFC16,d
+LDBA 0x0042,d ;B
+STBA 0xFC16,d
+LDBA 0x0043,d ;l
+STBA 0xFC16,d
+LDBA 0x0044,d ;a
+STBA 0xFC16,d
+LDBA 0x0045,d ;c
+STBA 0xFC16,d
+LDBA 0x0046,d ;k
+STBA 0xFC16,d
+STOP
+.ASCII "Jack Black"
+.END

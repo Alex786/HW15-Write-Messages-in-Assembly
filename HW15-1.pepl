@@ -1,0 +1,37 @@
+-------------------------------------------------------------------------------
+      Object
+Addr  code   Symbol   Mnemon  Operand     Comment
+-------------------------------------------------------------------------------
+             ; Alexander Brown
+             ; CSCI 320
+             ; HW 15 - Write Messages in Assembly
+
+0000  D1003D          LDBA    0x003D,d    ;J
+0003  F1FC16          STBA    0xFC16,d    
+0006  D1003E          LDBA    0x003E,d    ;a
+0009  F1FC16          STBA    0xFC16,d    
+000C  D1003F          LDBA    0x003F,d    ;c
+000F  F1FC16          STBA    0xFC16,d    
+0012  D10040          LDBA    0x0040,d    ;k
+0015  F1FC16          STBA    0xFC16,d    
+0018  D10041          LDBA    0x0041,d    ;space
+001B  F1FC16          STBA    0xFC16,d    
+001E  D10042          LDBA    0x0042,d    ;B
+0021  F1FC16          STBA    0xFC16,d    
+0024  D10043          LDBA    0x0043,d    ;l
+0027  F1FC16          STBA    0xFC16,d    
+002A  D10044          LDBA    0x0044,d    ;a
+002D  F1FC16          STBA    0xFC16,d    
+0030  D10045          LDBA    0x0045,d    ;c
+0033  F1FC16          STBA    0xFC16,d    
+0036  D10046          LDBA    0x0046,d    ;k
+0039  F1FC16          STBA    0xFC16,d    
+003C  00              STOP                
+003D  4A6163          .ASCII  "Jack Black"
+      6B2042 
+      6C6163 
+      6B     
+
+0047                  .END                  
+-------------------------------------------------------------------------------
+
